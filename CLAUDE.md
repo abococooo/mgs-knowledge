@@ -9,7 +9,10 @@ Owner: MGS — Modern International Solutions (الحلول الدولية ال�
 3. Write `articles/<slug>/ar.html` (Modern Standard Arabic, 900–1300 words) and `articles/<slug>/en.html` (the same content in natural English, not a literal translation).
    - Slug: lowercase English words and hyphens.
    - Structure: an intro (problem and why it matters), 5–8 `<h2>` sections with practical examples, at least one `<table>` or `<blockquote>` worked example, a `<div class="box"><strong>…</strong> …</div>` takeaway, and `<div class="refs"><strong>…</strong><ul>…</ul></div>` with 2–5 references and links.
-   - Allowed tags: p, h2, h3, ul, ol, li, strong, em, table, tr, th, td, blockquote, div.box, div.refs, a (external links with target="_blank" rel="noopener"). No scripts, styles, images or h1.
+   - End every article with this byline as the very last element (after the references):
+     Arabic: `<p class="byline"><strong>إعداد الفريق الاستشاري لشركة MGS</strong><br><a href="mailto:info@mgs-sa.com">info@mgs-sa.com</a></p>`
+     English: `<p class="byline"><strong>Prepared by the MGS consulting team</strong><br><a href="mailto:info@mgs-sa.com">info@mgs-sa.com</a></p>`
+   - Allowed tags: p, h2, h3, ul, ol, li, strong, em, table, tr, th, td, blockquote, div.box, div.refs, a (external links with target="_blank" rel="noopener"; mailto:info@mgs-sa.com in the byline), br (byline only). No scripts, styles, images or h1.
    - Tone: practical and specific, no marketing fluff, no political, religious or nationality topics.
 4. Self-check before publishing: facts verified, links open (HTTP 200), no repeated text, the Arabic reads naturally, and the HTML is well-formed.
 5. Add the entry at the TOP of `index.json` (slug, date YYYY-MM-DD, cat, minutes = words/180 rounded, ar{title, summary ≤ 200 chars}, en{title, summary}). Validate the JSON. Add a row at the top of `topics.md` and update "Next pillar".
