@@ -10,8 +10,8 @@ Owner: MGS — Modern International Solutions (الحلول الدولية ال�
    - Slug: lowercase English words and hyphens.
    - Structure: an intro (problem and why it matters), 5–8 `<h2>` sections with practical examples, at least one `<table>` or `<blockquote>` worked example, a `<div class="box"><strong>…</strong> …</div>` takeaway, and `<div class="refs"><strong>…</strong><ul>…</ul></div>` with 2–5 references and links.
    - End every article with this byline as the very last element (after the references):
-     Arabic: `<p class="byline"><strong>إعداد الفريق الاستشاري لشركة MGS</strong><br><a href="mailto:info@mgs-sa.com">info@mgs-sa.com</a></p>`
-     English: `<p class="byline"><strong>Prepared by the MGS consulting team</strong><br><a href="mailto:info@mgs-sa.com">info@mgs-sa.com</a></p>`
+     Arabic: `<p class="byline"><strong>إعداد: فريق MGS</strong><br><a href="mailto:info@mgs-sa.com">info@mgs-sa.com</a></p>`
+     English: `<p class="byline"><strong>By: MGS Team</strong><br><a href="mailto:info@mgs-sa.com">info@mgs-sa.com</a></p>`
    - Allowed tags: p, h2, h3, ul, ol, li, strong, em, table, tr, th, td, blockquote, div.box, div.refs, a (external links with target="_blank" rel="noopener"; mailto:info@mgs-sa.com in the byline), br (byline only). No scripts, styles, images or h1.
    - Tone: practical and specific, no marketing fluff, no political, religious or nationality topics.
 4. Self-check before publishing: facts verified, links open (HTTP 200), no repeated text, the Arabic reads naturally, and the HTML is well-formed.
