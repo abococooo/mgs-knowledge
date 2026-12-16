@@ -1,5 +1,19 @@
 [
   {
+    "slug": "nca-ecc-2024-iso-27001-integration",
+    "date": "2026-12-16",
+    "cat": "saudi-gcc",
+    "minutes": 6,
+    "ar": {
+      "title": "دمج الضوابط الأساسية للأمن السيبراني ECC-2:2024 في نظام ISO/IEC 27001",
+      "summary": "كيف تبني نظاماً واحداً يلبي ضوابط الهيئة الوطنية للأمن السيبراني ومتطلبات ISO/IEC 27001: مصفوفة ربط، وبيان قابلية تطبيق موحد، ومعالجة الفجوات، وتدقيق واحد بمعيارين."
+    },
+    "en": {
+      "title": "Integrating NCA ECC-2:2024 into your ISO/IEC 27001 system",
+      "summary": "How to build one system that meets both the NCA Essential Cybersecurity Controls and ISO/IEC 27001: a mapping, a combined Statement of Applicability, closing the gaps and one audit against both."
+    }
+  },
+  {
     "slug": "internal-audit-programme-iso-19011",
     "date": "2026-12-11",
     "cat": "auditing",
