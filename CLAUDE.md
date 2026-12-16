@@ -1,7 +1,7 @@
 # Weekly article run: rules
 
 Audience: quality, compliance and management professionals and decision makers in Saudi Arabia, Egypt and the GCC.
-Owner: MGS — Modern International Solutions (الحلول الدولية الحديثة), https://mgs-sa.com.
+Owner: MGS — Modern Global Solutions (الحلول الدولية الحديثة), https://mgs-sa.com.
 
 ## Each week
 1. Read `topics.md`. Pick the next pillar and a topic not covered before. Never repeat a topic or angle.
