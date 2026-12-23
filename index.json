@@ -1,5 +1,19 @@
 [
   {
+    "slug": "iso-iec-42001-ai-management-system-guide",
+    "date": "2026-12-23",
+    "cat": "ai-digital",
+    "minutes": 7,
+    "ar": {
+      "title": "نظام إدارة الذكاء الاصطناعي ISO/IEC 42001: من حصر الأنظمة إلى بيان قابلية التطبيق",
+      "summary": "ما تتطلبه ISO/IEC 42001:2023 عملياً: سجل لأنظمة الذكاء الاصطناعي، والفرق بين تقييم المخاطر وتقييم الأثر، والضوابط الـ38 في الملحق A، وخطوات بدء واقعية."
+    },
+    "en": {
+      "title": "ISO/IEC 42001 AI management system: from AI inventory to Statement of Applicability",
+      "summary": "What ISO/IEC 42001:2023 requires in practice: an AI inventory, the difference between risk assessment and impact assessment, the 38 Annex A controls and a realistic starting sequence."
+    }
+  },
+  {
     "slug": "nca-ecc-2024-iso-27001-integration",
     "date": "2026-12-16",
     "cat": "saudi-gcc",

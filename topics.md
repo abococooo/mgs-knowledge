@@ -1,6 +1,7 @@
 # Published topics (newest first)
 | Date | Slug | Pillar | Standards |
 |---|---|---|---|
+| 2026-12-23 | iso-iec-42001-ai-management-system-guide | AI and digital | ISO/IEC 42001:2023, ISO/IEC 42005:2025 |
 | 2026-12-16 | nca-ecc-2024-iso-27001-integration | Saudi / GCC context | NCA ECC-2:2024, ISO/IEC 27001:2022 |
 | 2026-12-11 | internal-audit-programme-iso-19011 | Auditing | ISO 19011, HS clause 9.2 |
 
@@ -11,4 +12,4 @@
 4. Auditing: auditing and certification (ISO 19011, ISO/IEC 17021-1, preparing for stage 1 / stage 2, common nonconformities).
 5. Saudi / GCC context: how ISO links to national requirements (NCA ECC, SDAIA PDPL, SASO, Vision 2030 quality programs, EFQM / King Abdulaziz Quality Award).
 6. AI and digital: ISO/IEC 42001, AI governance, ISO/IEC 27701, ISO/IEC 20000-1.
-Next pillar after the latest entry: 6 (AI and digital).
+Next pillar after the latest entry: 1 (Clause explained).

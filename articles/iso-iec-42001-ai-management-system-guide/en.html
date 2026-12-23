@@ -1,0 +1,66 @@
+<p>Artificial intelligence has moved into everyday business processes faster than most management systems have adapted. A recruitment team screens CVs with an AI tool, customer service runs a chatbot, finance relies on a forecasting model bought from a vendor. In many organizations nobody can say how many AI systems are in use, who owns each one, what data it was trained on, or what happens when it gets a decision wrong. These are exactly the questions an auditor, a regulator or a major customer is starting to ask.</p>
+<p>ISO/IEC 42001:2023 is the international standard that turns those questions into a management system. This article explains what it requires, how its key clauses and Annex A controls work in practice, and how to start without building a separate bureaucracy.</p>
+
+<h2>1. What ISO/IEC 42001 is</h2>
+<p>ISO/IEC 42001:2023, <em>Information technology — Artificial intelligence — Management system</em>, was published in December 2023 by the joint ISO/IEC committee on artificial intelligence (JTC 1/SC 42). It sets requirements for establishing, implementing, maintaining and continually improving an AI management system (AIMS). It applies to organizations of any size or sector that develop, provide or use AI-based products or services, so a company that only buys and uses AI tools is in scope as much as one that builds models.</p>
+<p>Certification is voluntary and, as with other ISO standards, is carried out by certification bodies, not by ISO itself.</p>
+
+<h2>2. A familiar structure with new content</h2>
+<p>Clauses 4 to 10 follow the same pattern as ISO 9001, ISO 14001 and ISO/IEC 27001: context, leadership, planning, support, operation, performance evaluation and improvement. If you already run one of those systems, its document control, internal audit, management review and corrective action can be extended rather than rebuilt. What is new sits mainly in three places:</p>
+<ul>
+<li><strong>Clause 5.2 AI policy</strong>, supported by controls in Annex A.2.</li>
+<li><strong>Clause 6.1</strong>, which splits planning into AI risk assessment (6.1.2), AI risk treatment (6.1.3) and AI system impact assessment (6.1.4), with matching operational clauses 8.2, 8.3 and 8.4.</li>
+<li><strong>Annex A</strong>, a normative list of 38 reference controls in nine groups, with implementation guidance in Annex B.</li>
+</ul>
+
+<h2>3. Start with an AI inventory and a clear scope</h2>
+<p>Clause 4.3 requires you to determine the scope of the AIMS. In practice, you cannot set a sensible scope until you know which AI systems you have. Build an inventory that records, for each system: its purpose, business owner, whether it was developed internally or supplied by a third party, the data it uses, the decisions it influences, and who is affected by its outputs. Include AI features embedded in licensed software, such as automated scoring in an HR platform; these are the most often missed.</p>
+<p>The inventory also tells you your role. An organization that develops models faces the full set of life cycle controls; one that mainly uses supplier systems will put more weight on supplier, data and responsible-use controls.</p>
+
+<h2>4. Risk assessment and impact assessment are not the same thing</h2>
+<p>This is the distinction most first-time implementers miss. The AI risk assessment (6.1.2) looks at risks to the organization and its objectives. The AI system impact assessment (6.1.4) looks outward: the standard asks for a defined process to assess potential consequences for individuals or groups of individuals, and for societies, from the system's deployment, its intended use and its foreseeable misuse, taking into account the technical and societal context and the applicable jurisdictions.</p>
+<p>The two are linked: the results of the impact assessment must be documented and considered in the risk assessment. Clause 8.4 then requires impact assessments to be repeated at planned intervals or when significant changes are proposed, with records of all results kept. For detailed method, ISO/IEC 42005:2025 gives guidance specifically on AI system impact assessment and was written to complement ISO/IEC 42001.</p>
+<blockquote><strong>Worked example (illustrative):</strong> a company uses a supplier's AI tool to shortlist job applicants. The risk assessment flags business risks: vendor lock-in, a data protection breach, and loss of trust if the tool is found unreliable. The impact assessment asks a different question: could qualified applicants from some groups be filtered out systematically, and could a rejected applicant ever find out why? The outcome feeds back into treatment: a human recruiter reviews every rejection in the first six months, the supplier is asked for documentation on training data, and the tool is re-assessed before any major update goes live.</blockquote>
+
+<h2>5. The Statement of Applicability and the 38 controls</h2>
+<p>As in ISO/IEC 27001, clause 6.1.3 requires you to compare the controls you selected with Annex A to make sure nothing necessary has been omitted, and to produce a Statement of Applicability that lists the necessary controls and justifies each inclusion or exclusion. The nine control groups are:</p>
+<table>
+<tr><th>Annex A group</th><th>Controls</th><th>What it covers in practice</th></tr>
+<tr><td>A.2 Policies related to AI</td><td>3</td><td>AI policy, alignment with other policies, periodic review</td></tr>
+<tr><td>A.3 Internal organization</td><td>2</td><td>AI roles and responsibilities; a route for reporting concerns</td></tr>
+<tr><td>A.4 Resources for AI systems</td><td>5</td><td>Documenting data, tooling, computing and human resources</td></tr>
+<tr><td>A.5 Assessing impacts of AI systems</td><td>4</td><td>The impact assessment process, its records, and impacts on individuals, groups and society</td></tr>
+<tr><td>A.6 AI system life cycle</td><td>9</td><td>Requirements, design, verification and validation, deployment, operation and monitoring, technical documentation, event logs</td></tr>
+<tr><td>A.7 Data for AI systems</td><td>5</td><td>Data acquisition, data quality, provenance and preparation</td></tr>
+<tr><td>A.8 Information for interested parties</td><td>4</td><td>User documentation, external reporting, communicating incidents</td></tr>
+<tr><td>A.9 Use of AI systems</td><td>3</td><td>Processes and objectives for responsible use; intended use</td></tr>
+<tr><td>A.10 Third-party and customer relationships</td><td>3</td><td>Allocating responsibilities with suppliers and customers</td></tr>
+</table>
+<p>A user-only organization may justify excluding some development controls in A.6, but it should expect an auditor to look hard at A.7, A.9 and A.10.</p>
+
+<h2>6. Data and suppliers: where gaps usually appear</h2>
+<p>Two control groups tend to produce the most findings. Under A.7, organizations often cannot show where training or input data came from (provenance, A.7.5) or how its quality was judged as fit for purpose (A.7.4). Under A.10, contracts with AI vendors rarely say who is responsible for monitoring performance, reporting incidents or notifying model changes. A practical fix is to add an AI annex to supplier due diligence: questions on data sources, testing, known limitations, change notification and incident reporting.</p>
+<p>Event logging (A.6.2.8) is another quiet gap. If a system's decisions cannot be reconstructed after a complaint, neither the investigation nor the corrective action (clause 10.2) will have evidence to work with.</p>
+
+<h2>7. Objectives, monitoring and review</h2>
+<p>Clause 6.2 requires AI objectives that are consistent with the AI policy, measurable where practicable, monitored, communicated and documented. Good objectives are specific to a system, for example the share of AI-assisted decisions reviewed by a person, the time to investigate a reported concern, or the proportion of inventory entries with a current impact assessment. Feed these into the management review (9.3) and internal audit programme (9.2) you already run, not a separate committee that meets once.</p>
+
+<h2>8. A realistic starting sequence</h2>
+<ol>
+<li>Agree ownership at top management level and draft the AI policy.</li>
+<li>Build the AI inventory and set the scope.</li>
+<li>Define the risk and impact assessment methods, then pilot them on two or three systems with the highest impact on people.</li>
+<li>Draft the Statement of Applicability against Annex A.</li>
+<li>Close priority gaps, usually data, suppliers and logging.</li>
+<li>Run an internal audit and a management review before approaching a certification body.</li>
+</ol>
+
+<div class="box"><strong>Takeaway:</strong> ISO/IEC 42001 is not a technical standard for data scientists; it is a management system for anyone who relies on AI. Start with an honest inventory, keep the risk assessment and the impact assessment as separate but linked processes, justify every Annex A decision in the Statement of Applicability, and build on the ISO system you already have.</div>
+
+<div class="refs"><strong>References</strong>
+<ul>
+<li>ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system. <a href="https://www.iso.org/standard/42001" target="_blank" rel="noopener">iso.org/standard/42001</a></li>
+<li>ISO — ISO/IEC 42001 explained: what it is. <a href="https://www.iso.org/home/insights-news/resources/iso-42001-explained-what-it-is.html" target="_blank" rel="noopener">iso.org</a></li>
+<li>ISO/IEC 42005:2025 — AI system impact assessment. <a href="https://www.iso.org/standard/42005" target="_blank" rel="noopener">iso.org/standard/42005</a></li>
+</ul></div>
+<p class="byline"><strong>By: MGS Team</strong><br><a href="mailto:info@mgs-sa.com">info@mgs-sa.com</a></p>
