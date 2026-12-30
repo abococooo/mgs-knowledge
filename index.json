@@ -1,5 +1,19 @@
 [
   {
+    "slug": "climate-change-clause-4-1-4-2-amendment",
+    "date": "2026-12-30",
+    "cat": "clause-explained",
+    "minutes": 6,
+    "ar": {
+      "title": "تغيّر المناخ في البندين 4.1 و4.2: كيف تجيب عن سؤال المدقق بعد تعديل 2024",
+      "summary": "ما يطلبه تعديل العمل المناخي لعام 2024 على مواصفات أنظمة الإدارة، وكيف يدققه المدققون، ومثال عملي لتحديد صلة المناخ بأنظمة الجودة والسلامة وأمن المعلومات والبيئة."
+    },
+    "en": {
+      "title": "Climate change in clauses 4.1 and 4.2: answering the auditor's question after the 2024 amendment",
+      "summary": "What the 2024 climate action amendment to management system standards requires, how certification bodies audit it, and a worked example for quality, safety, information security and environmental systems."
+    }
+  },
+  {
     "slug": "iso-iec-42001-ai-management-system-guide",
     "date": "2026-12-23",
     "cat": "ai-digital",
